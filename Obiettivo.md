@@ -1,0 +1,1 @@
+Creazione di un gioco per la riabilitazione o  per l'utilizzo da parte di persone inabilitate.
